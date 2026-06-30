@@ -1,0 +1,127 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+
+body{
+    min-height:100vh;
+    background:#0f172a;
+    display:flex;
+    justify-content:center;
+    align-items:flex-start;
+    padding:40px 20px;
+}
+
+.app{
+    width:100%;
+    max-width:800px;
+}
+
+h1{
+    color:white;
+    text-align:center;
+    margin-bottom:20px;
+}
+
+.input-group{
+    display:flex;
+    gap:10px;
+    margin-bottom:20px;
+}
+
+.expense-input,
+.amount-input{
+    flex:1;
+    padding:14px;
+    border:none;
+    border-radius:10px;
+    font-size:16px;
+}
+
+.amount-input{
+    max-width:160px;
+}
+
+.expense-input:focus,
+.amount-input:focus{
+    outline:2px solid #3b82f6;
+}
+
+.add-btn{
+    padding:14px 20px;
+    border:none;
+    border-radius:10px;
+    background:#3b82f6;
+    color:white;
+    font-size:16px;
+    font-weight:600;
+    cursor:pointer;
+}
+
+.add-btn:hover{
+    background:#2563eb;
+}
+
+.total-expense{
+    color:white;
+    margin-bottom:20px;
+}
+
+.expense-container{
+    background:#1e293b;
+    border-radius:15px;
+    padding:20px;
+    min-height:250px;
+
+    display:flex;
+    flex-direction:column;
+    gap:12px;
+}
+
+.expense-card{
+    background:#334155;
+    color:white;
+    padding:15px;
+    border-radius:10px;
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.expense-info{
+    display:flex;
+    gap:20px;
+    font-size:16px;
+    font-weight:500;
+}
+
+.delete-btn{
+    border:none;
+    background:#ef4444;
+    color:white;
+    padding:8px 14px;
+    border-radius:16px;
+    cursor:pointer;
+}
+
+.delete-btn:hover{
+    background:#dc2626;
+}
+.expense-text{
+    font-size:18px;
+    font-weight:600;
+    color:#333;
+}
+.expense-item{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    background:white;
+    padding:9px;
+    margin:6px 0;
+    border-radius:20px;
+    box-shadow:0 2px 10px rgba(0,0,0,0.1);
+}
